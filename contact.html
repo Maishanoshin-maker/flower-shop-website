@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Contact Us </title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Leckerli+One&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link href = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+	<a href="#">
+		<img src="image/logo.jpg" width="150" height="50">
+	</a>
+	<ul class="navbar">
+		<a href="index.html"><li>Home</li></a>
+		<a href="shop.html"><li>Shop</li></a>
+		<a href="contact.html"><li>Contact</li></a>
+	</ul>
+
+</header>
+
+<body>
+
+	<div class = "contact-section">
+		<div>
+			<h6> Contact Us </h6>
+		</div>
+
+	<script>
+	function ValidateForm()
+	{
+	if (document.forms["Formie"]["name"].value==null || document.forms["Formie"]["name"].value=="")
+		{
+			alert("Name must be filled out.");
+			return false;
+		}
+	if (document.forms["Formie"]["email"].value==null || document.forms["Formie"]["email"].value=="")
+		{
+			alert("E-mail must be filled out.");
+			return false;
+		}
+	if (document.forms["Formie"]["phone"].value==null || document.forms["Formie"]["phone"].value=="")
+		{
+			alert("Phone Number must be filled out.");
+			return false;
+	}
+	if (document.forms["Formie"]["address"].value==null || document.forms["Formie"]["address"].value=="")
+		{
+			alert("Address must be filled out.");
+			return false;
+	}
+	if (document.forms["Formie"]["quantity"].value==null || document.forms["Formie"]["quantity"].value=="")
+		{
+			alert("Please enter the number of Bouquets");
+			return false;
+	}
+	return True;
+}
+</script>
+<div class="container">
+	<div class="main-container">
+<form name="Formie" onsubmit="return ValidateForm()">
+
+<fieldset>
+<legend>Place Order</legend>
+ <h10>Payments only accepted by Cash when delivered </h10><br></br>
+
+	Name: <input type="text" name="name"><br></br>
+	E-mail: <input type="text" name="email"><br></br>
+	Phone Number: <input type="text" name="phone"><br></br>
+	Address: <input type="text" name="address"><br></br>
+	Pick a Bouquet
+	<select name= "music">
+		<option>Red Rose</option>
+		<option>Ivy</option>
+		<option>Multicolor Flower</option>
+		<option>Lavender</option>
+		<option>Yellow Tulips</option>
+		<option>Purple Tulips</option>
+		<option>Sunflower</option>
+		<option>Daisy</option>
+	</select><br></br>
+	Quantity: <input type="text" name="quantity"><br></br>
+
+	<input type="submit" name="Click to submit"/>
+</fieldset>
+</form>
+
+	<div class="contact-info">
+			<div><i class="fa-solid fa-location-dot"></i> 300 Jay st, Brooklyn, NY 11205</div><br>
+			<div><i class="fa-solid fa-envelope"></i> Flowerbyflorina@gmail.com</div><br>
+			<div><i class="fa-solid fa-phone"></i> +123 456 7891 <br><br></div>
+			<div><i class="fa-solid fa-clock"></i> Monday- Sunday 10:00am to 6pm</div>
+		</div>
+
+		<div class = "map">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3025.0185833722667!2d-73.98956896871029!3d40.69558836974607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a4a6c6aa0a7%3A0xf4a4859890289a28!2s300%20Jay%20St%2C%20Brooklyn%2C%20NY%2011201!5e0!3m2!1sen!2sus!4v1733771272687!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="30" height="30"> </iframe>
+		</div>
+
+</div>
+		
+
+	</div>
+
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

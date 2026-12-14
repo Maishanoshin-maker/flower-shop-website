@@ -1,0 +1,303 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Montserrat', sans-serif;
+	text-decoration: none;
+	scroll-behavior: smooth;
+}
+
+header{
+	position: fixed;
+	width: 100%;
+	height: 150%;
+	align-items: center;
+	padding:5px;
+	text-decoration: none;
+	transition: 0.5s ease-in;
+	color: black;
+	position: relative;
+ 	z-index: 10;   
+	
+}
+.navbar {
+    display:flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    justify-content: flex-end;
+    background:lightgray;
+    margin-bottom: 0;
+    
+
+}
+.navbar li {
+    margin-right: 20px;
+    position: right;
+    margin-left: 20px;
+
+}
+.navbar a{
+	color:ver(--text-color);
+	font-size: 20px;
+	font-weight: bold;
+	margin:10px 22px;
+	transition: all .50s ease;
+	color:#000;
+
+}
+.navbar a:hover{
+	color: white;
+
+
+}
+
+section{
+	padding: 0px;
+	text-align: center;
+	margin-top: 0px;
+	padding-right: 70px;
+
+}
+
+
+.home{
+	position: relative;
+	width: 100%;
+	height: 100vh;
+	background-image:url(image/background.jpg.avif);
+	background-size: cover;
+	background-position: center;
+	justify-content: flex-start;
+	display: right;
+	align-items: center;
+
+}
+.home-text h1{
+	font-family: "Leckerli One", serif;
+	font-size: 70px;
+	color: black;
+	margin-bottom: 30px;
+}
+
+.home-text p{
+	color:hotpink;
+	font-size: 21px;
+	line-height: 33px;
+	margin-bottom: 60px;
+	padding-right: 48px;
+	text-align:right;
+}
+
+.btn{
+	padding: 20px;
+	background-color: lightgreen;
+	color:darkgreen;
+	font-weight: bold;
+	font-size: 20px;
+	border-radius: 30px;
+	transition: all .50s ease;
+	text-align: right;
+	float: right;
+	margin-right: 50px;
+
+
+}
+
+.btn:hover{
+	background: white;
+}
+
+.banner{
+	display: grid;
+	align-items: center;
+	grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+	gap: 2.5rem;
+	margin-left: 0;
+	padding-left: 90px;
+	padding-top: 90px;
+	padding-right: 90px;
+}
+
+.banner-img{
+	overflow: hidden;
+}
+
+.banner-img img{
+	width: 100%;
+	display: block;
+	transition: transform 0.5s;
+	margin-bottom: 20px;
+	margin-top: 5px;
+
+}
+
+.banner-img:hover img{
+	transform: scale(1.1);
+}
+
+
+h1{
+	padding: 190px;
+	text-align: right;
+	margin-top: 0px;
+	padding-right: 50px;
+	padding-bottom: 0px;
+}
+
+
+.new-content{
+	display: grid;
+	align-items: center;
+	grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+	gap: 2.5rem;
+	text-align: center;
+	margin: 30px;
+}
+
+.row img{
+	width: 250;
+	hight:250;
+
+}
+
+
+
+h3{
+	margin-bottom: 5px;
+	margin-top: 5px;
+}
+
+h4{
+	margin-bottom: 10px;
+}
+
+h5{
+	padding: 10px;
+	background-color: hotpink;
+	color:white;
+	font-weight: bold;
+	font-size: 15px;
+	border-radius: 10px;
+	transition: all .50s ease;
+	text-align: center;
+	float: center;
+	margin-right: 0;
+	margin-left: 0;
+	width: auto; 
+	padding-right: 0;
+	padding-left: 0; 
+}
+
+h5:hover{
+	background: #EBB8DD;
+	color:hotpink;
+}
+
+.row img:hover{
+	transform: scale(1.1);
+}
+
+.row img{
+	overflow: hidden;
+	transition: transform 0.3s ease;
+}
+
+h6{
+	
+	font-weight: bold;
+	font-size: 30px;
+	background-color: hotpink;
+	color: white;
+	display: inline-block; 
+    border-radius: 10px;
+    margin-left: 600px;
+    margin-bottom: 30px;
+    padding: 10px;
+    align-items: center;
+
+
+
+
+}
+.contact-info{
+
+	background-color: #F3E4E9;
+	display: inline-block;
+	border-radius: 10px;
+	align-items:center;
+	margin-left: 20 px;
+	padding: 20px;
+	color: darkgreen;
+	font-weight: 600;
+	text-align: center;
+	margin-top: 410px;
+	margin-right: 0px;
+
+	
+}
+
+
+.contact-section {
+	position: relative;
+	width: 100%;
+	height: 100vh;
+	background-image:url(image/bg.jpg.avif);
+	background-size: cover;
+	background-position: center;
+	justify-content: flex-start;
+	display: right;
+	align-items: center;
+
+}
+
+.map{
+	 border-radius: 5px;
+    border: 1px;
+    margin-left: 30px;
+}
+
+legend{
+	font-weight: bold;
+	font-size: 40px;
+	text-align: center;
+	display: inline;
+	width: 400px;
+
+
+}
+
+
+fieldset{
+	width: 100px;
+	background-color: deeppink;
+	color: white;
+	margin-left: 20px;
+	padding: 20px;
+	margin-right: 0px;
+	padding-right: 20px;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.container{
+ 	 display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+
+}
+
+.main-container {
+    display: flex;
+	align-items: flex-start;
+	gap:5px;
+
+}
+h10{
+	font-weight: bold;
+	color: yellow;
+
+}
+
